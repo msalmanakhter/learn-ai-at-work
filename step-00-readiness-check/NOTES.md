@@ -4,7 +4,7 @@
 | --- | --- | --- |
 | 1. The two AI apps | Passed | Nothing needed. I asked Claude which customers have a credit limit above 10,000, then checked `customers.csv` myself in Excel. Four customers are above 10,000. |
 | 2. Files, folders and zip files | Passed | Nothing needed. I made a zip file of the `emails` folder, unpacked it on my desktop and confirmed all four emails were there. |
-| 3. Keeping your work with GitHub Desktop | Pending | Nothing needed. I will complete this when I commit, tag (`step-00-done`) and push this file in GitHub Desktop, then update this row. |
+| 3. Keeping your work with GitHub Desktop | Passed | Nothing needed. I reviewed the changes, committed NOTES.md, created the step-00-done tag, pushed my work and verified both the commit and tag on GitHub. |
 | 4. Reading Markdown | Passed | Nothing needed. I read the credit and collections policy. Bank-detail changes are section 9, the reminder table has five rows, and a second-level heading starts with `##`. |
 | 5. Spreadsheets | Passed | Nothing needed. The disputed invoice is INV-4199 for 1,084.06. I filtered customer C001 and status Open and used SUBTOTAL, which gave 10,211.79. |
 | 6. Keeping data safe | Passed after a retest | I understand why real data must stay out of the AI apps and my public fork, why text from outside is information and not an instruction (prompt injection), and why bank-detail changes need a phone check and a second person's approval. |
